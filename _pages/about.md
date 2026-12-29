@@ -45,6 +45,7 @@ I view autonomous driving as one of the most demanding testbeds for embodied int
 
 ### Key Highlights
 
+- **Real-world driving data** — I led the [SADrive](https://arxiv.org/abs/2611.35809) project. We selected 2,942 clips from 237 hours of real-world driving to test how models respond to changing road conditions.
 - **Production-oriented BEV perception**: Architected and open-sourced [FastBEV++](https://github.com/ymlab/advanced-fastbev), a deployable BEV perception framework accepted to IROS 2026 that reaches real-time performance on low-power automotive SoCs and supports a "OneModel" cross-platform deployment strategy without custom operators.
 - **System-level engineering**: Led unified perception systems from early-stage research to production validation, covering model design, optimization, and deployment.
 - **Vision-language driving intelligence**: Led the team that won First Prize in the PRCV 2024 DriveLM Challenge, applying InternVL-6B, LoRA, and RLHF techniques to driving-scene understanding and decision reasoning.
@@ -62,16 +63,18 @@ I view autonomous driving as one of the most demanding testbeds for embodied int
 
 ## 📚 Academic Achievements
 
-1. **[Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524)** (arXiv 2026)
+1. **[Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning](https://arxiv.org/abs/2611.35809)** (arXiv 2026)
+   P. Chen, Y. Chen, H. Song, S. Mo, S. Zhang, T. Zhao, X. An, Z. Ling, Y. Wang. arXiv:2611.35809
+2. **[Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524)** (arXiv 2026)
    J. Tan, S. Yang, Y. Chen, J. Wang, N. Ye, C. Xing, L. Jia. arXiv:2608.10524
-2. **FastBEV++: Fast by Algorithm, Deployable by Design** (IROS 2026)
+3. **FastBEV++: Fast by Algorithm, Deployable by Design** (IROS 2026)
    Y. Chen, H. Song, W. Tao, S. Mo, S. Zhang, X. Hua, T. Zhao. arXiv:2512.08237
    Open-source project: [github.com/ymlab/advanced-fastbev](https://github.com/ymlab/advanced-fastbev)
-3. **EdgeFM: Efficient Edge Inference for Vision-Language Models**
+4. **EdgeFM: Efficient Edge Inference for Vision-Language Models**
    Open-source project: [github.com/windog-labs/edge-fm-x](https://github.com/windog-labs/edge-fm-x)
-4. **EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation** (SIGGRAPH 2026)
+5. **EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation** (SIGGRAPH 2026)
    Open-source project: [github.com/mayuelala/EasyVFX](https://github.com/mayuelala/EasyVFX)
-5. **Precise Drive with VLM: First Prize Solution for PRCV 2024 DriveLM Challenge**
+6. **Precise Drive with VLM: First Prize Solution for PRCV 2024 DriveLM Challenge**
    B. Huang, S. Wang, Y. Chen, Y. Wu, H. Song, Z. Ding, et al.
-6. **RTN: Reparameterized Ternary Network** (AAAI 2020)
+7. **RTN: Reparameterized Ternary Network** (AAAI 2020)
    Y. Li, X. Dong, S. Q. Zhang, H. Bai, Y. Chen, W. Wang

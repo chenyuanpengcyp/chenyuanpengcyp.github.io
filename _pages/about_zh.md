@@ -43,6 +43,7 @@ latest_posts:
 
 ### 重点经历
 
+- **真实驾驶数据集**　作为 [SADrive](https://arxiv.org/abs/2611.35809) 项目负责人，我带领团队从 237 小时的实车行驶数据中选取了 2,942 个片段，用于评估模型能否根据路况变化调整驾驶动作。
 - **面向量产的 BEV 感知架构**：主导并开源 [FastBEV++](https://github.com/ymlab/advanced-fastbev)，该工作被 IROS 2026 录用，在低功耗车规级 SoC 上实现实时推理，并支持无自定义算子的跨平台部署。
 - **系统级工程落地**：从零到一推进统一感知系统的方案设计、模型优化、部署适配与量产验证。
 - **视觉语言驾驶智能**：带领团队获得 PRCV 2024 DriveLM 挑战赛一等奖，将多模态大模型用于驾驶场景理解与决策推理。
@@ -58,16 +59,18 @@ latest_posts:
 
 ## 📚 学术成果
 
-1. **[Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524)** (arXiv 2026)
+1. **[Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning](https://arxiv.org/abs/2611.35809)** (arXiv 2026)
+   P. Chen, Y. Chen, H. Song, S. Mo, S. Zhang, T. Zhao, X. An, Z. Ling, Y. Wang. arXiv:2611.35809
+2. **[Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524)** (arXiv 2026)
    J. Tan, S. Yang, Y. Chen, J. Wang, N. Ye, C. Xing, L. Jia. arXiv:2608.10524
-2. **FastBEV++: Fast by Algorithm, Deployable by Design** (IROS 2026)
+3. **FastBEV++: Fast by Algorithm, Deployable by Design** (IROS 2026)
    Y. Chen, H. Song, W. Tao, S. Mo, S. Zhang, X. Hua, T. Zhao. arXiv:2512.08237
    开源项目：[github.com/ymlab/advanced-fastbev](https://github.com/ymlab/advanced-fastbev)
-3. **EdgeFM: Efficient Edge Inference for Vision-Language Models**
+4. **EdgeFM: Efficient Edge Inference for Vision-Language Models**
    开源项目：[github.com/windog-labs/edge-fm-x](https://github.com/windog-labs/edge-fm-x)
-4. **EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation** (SIGGRAPH 2026)
+5. **EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation** (SIGGRAPH 2026)
    开源项目：[github.com/mayuelala/EasyVFX](https://github.com/mayuelala/EasyVFX)
-5. **Precise Drive with VLM: First Prize Solution for PRCV 2024 DriveLM Challenge**
+6. **Precise Drive with VLM: First Prize Solution for PRCV 2024 DriveLM Challenge**
    B. Huang, S. Wang, Y. Chen, Y. Wu, H. Song, Z. Ding, et al.
-6. **RTN: Reparameterized Ternary Network** (AAAI 2020)
+7. **RTN: Reparameterized Ternary Network** (AAAI 2020)
    Y. Li, X. Dong, S. Q. Zhang, H. Bai, Y. Chen, W. Wang
