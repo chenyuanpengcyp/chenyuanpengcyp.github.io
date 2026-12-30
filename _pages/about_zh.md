@@ -43,6 +43,7 @@ latest_posts:
 
 ### 重点经历
 
+- **可控视频生成**　我们的论文 [GuideStar](https://arxiv.org/html/2612.46257) 已被 **AAAI 2027** 录用。GuideStar 在自回归视频生成的每个阶段，将深度图、草图等引导信号与当前的时间片段和空间分辨率对齐。
 - **真实驾驶数据集**　作为 [SADrive](https://arxiv.org/abs/2611.35809) 项目负责人，我带领团队从 237 小时的实车行驶数据中选取了 2,942 个片段，用于评估模型能否根据路况变化调整驾驶动作。
 - **面向量产的 BEV 感知架构**：主导并开源 [FastBEV++](https://github.com/ymlab/advanced-fastbev)，该工作被 IROS 2026 录用，在低功耗车规级 SoC 上实现实时推理，并支持无自定义算子的跨平台部署。
 - **系统级工程落地**：从零到一推进统一感知系统的方案设计、模型优化、部署适配与量产验证。
@@ -59,20 +60,23 @@ latest_posts:
 
 ## 📚 学术成果
 
-1. **[Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning](https://arxiv.org/abs/2611.35809)** (arXiv 2026)<br>
+1. **[GuideStar: Architecture-Native Spatial Guidance for Space-Time Autoregression Video Generation](https://arxiv.org/html/2612.46257)** (AAAI 2027)<br>
+   S. Mo, Y. Chen, J. Tang, Y. Ma.<br>
+   [arXiv:2612.46257](https://arxiv.org/abs/2612.46257)
+2. **[Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning](https://arxiv.org/abs/2611.35809)** (arXiv 2026)<br>
    P. Chen, Y. Chen, H. Song, S. Mo, S. Zhang, T. Zhao, X. An, Z. Ling, Y. Wang.<br>
    [arXiv:2611.35809](https://arxiv.org/abs/2611.35809)
-2. **[Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524)** (arXiv 2026)<br>
+3. **[Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524)** (arXiv 2026)<br>
    J. Tan, S. Yang, Y. Chen, J. Wang, N. Ye, C. Xing, L. Jia.<br>
    [arXiv:2608.10524](https://arxiv.org/abs/2608.10524)
-3. **FastBEV++: Fast by Algorithm, Deployable by Design** (IROS 2026)
+4. **FastBEV++: Fast by Algorithm, Deployable by Design** (IROS 2026)
    Y. Chen, H. Song, W. Tao, S. Mo, S. Zhang, X. Hua, T. Zhao. arXiv:2512.08237
    开源项目：[github.com/ymlab/advanced-fastbev](https://github.com/ymlab/advanced-fastbev)
-4. **EdgeFM: Efficient Edge Inference for Vision-Language Models**
+5. **EdgeFM: Efficient Edge Inference for Vision-Language Models**
    开源项目：[github.com/windog-labs/edge-fm-x](https://github.com/windog-labs/edge-fm-x)
-5. **EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation** (SIGGRAPH 2026)
+6. **EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation** (SIGGRAPH 2026)
    开源项目：[github.com/mayuelala/EasyVFX](https://github.com/mayuelala/EasyVFX)
-6. **Precise Drive with VLM: First Prize Solution for PRCV 2024 DriveLM Challenge**
+7. **Precise Drive with VLM: First Prize Solution for PRCV 2024 DriveLM Challenge**
    B. Huang, S. Wang, Y. Chen, Y. Wu, H. Song, Z. Ding, et al.
-7. **RTN: Reparameterized Ternary Network** (AAAI 2020)
+8. **RTN: Reparameterized Ternary Network** (AAAI 2020)
    Y. Li, X. Dong, S. Q. Zhang, H. Bai, Y. Chen, W. Wang

@@ -45,6 +45,7 @@ I view autonomous driving as one of the most demanding testbeds for embodied int
 
 ### Key Highlights
 
+- **Controllable video generation** — Our paper [GuideStar](https://arxiv.org/html/2612.46257) was accepted to **AAAI 2027**. GuideStar aligns spatial cues such as depth maps and sketches with the time segment and resolution of each stage of autoregressive video generation.
 - **Real-world driving data** — I led the [SADrive](https://arxiv.org/abs/2611.35809) project. We selected 2,942 clips from 237 hours of real-world driving to test how models respond to changing road conditions.
 - **Production-oriented BEV perception**: Architected and open-sourced [FastBEV++](https://github.com/ymlab/advanced-fastbev), a deployable BEV perception framework accepted to IROS 2026 that reaches real-time performance on low-power automotive SoCs and supports a "OneModel" cross-platform deployment strategy without custom operators.
 - **System-level engineering**: Led unified perception systems from early-stage research to production validation, covering model design, optimization, and deployment.
@@ -63,20 +64,23 @@ I view autonomous driving as one of the most demanding testbeds for embodied int
 
 ## 📚 Academic Achievements
 
-1. **[Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning](https://arxiv.org/abs/2611.35809)** (arXiv 2026)<br>
+1. **[GuideStar: Architecture-Native Spatial Guidance for Space-Time Autoregression Video Generation](https://arxiv.org/html/2612.46257)** (AAAI 2027)<br>
+   S. Mo, Y. Chen, J. Tang, Y. Ma.<br>
+   [arXiv:2612.46257](https://arxiv.org/abs/2612.46257)
+2. **[Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning](https://arxiv.org/abs/2611.35809)** (arXiv 2026)<br>
    P. Chen, Y. Chen, H. Song, S. Mo, S. Zhang, T. Zhao, X. An, Z. Ling, Y. Wang.<br>
    [arXiv:2611.35809](https://arxiv.org/abs/2611.35809)
-2. **[Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524)** (arXiv 2026)<br>
+3. **[Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524)** (arXiv 2026)<br>
    J. Tan, S. Yang, Y. Chen, J. Wang, N. Ye, C. Xing, L. Jia.<br>
    [arXiv:2608.10524](https://arxiv.org/abs/2608.10524)
-3. **FastBEV++: Fast by Algorithm, Deployable by Design** (IROS 2026)
+4. **FastBEV++: Fast by Algorithm, Deployable by Design** (IROS 2026)
    Y. Chen, H. Song, W. Tao, S. Mo, S. Zhang, X. Hua, T. Zhao. arXiv:2512.08237
    Open-source project: [github.com/ymlab/advanced-fastbev](https://github.com/ymlab/advanced-fastbev)
-4. **EdgeFM: Efficient Edge Inference for Vision-Language Models**
+5. **EdgeFM: Efficient Edge Inference for Vision-Language Models**
    Open-source project: [github.com/windog-labs/edge-fm-x](https://github.com/windog-labs/edge-fm-x)
-5. **EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation** (SIGGRAPH 2026)
+6. **EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation** (SIGGRAPH 2026)
    Open-source project: [github.com/mayuelala/EasyVFX](https://github.com/mayuelala/EasyVFX)
-6. **Precise Drive with VLM: First Prize Solution for PRCV 2024 DriveLM Challenge**
+7. **Precise Drive with VLM: First Prize Solution for PRCV 2024 DriveLM Challenge**
    B. Huang, S. Wang, Y. Chen, Y. Wu, H. Song, Z. Ding, et al.
-7. **RTN: Reparameterized Ternary Network** (AAAI 2020)
+8. **RTN: Reparameterized Ternary Network** (AAAI 2020)
    Y. Li, X. Dong, S. Q. Zhang, H. Bai, Y. Chen, W. Wang
