@@ -33,15 +33,17 @@ latest_posts:
 
 ## 🔭 About Me
 
-I am **Yuanpeng Chen**, a senior algorithm expert and team lead working on production autonomous driving and deployable multi-modal AI. My work connects vehicle-scale perception and decision systems with end-to-end driving, BEV perception, Vision-Language-Action (VLA) models, world models, and efficient edge inference.
+I’m **Yuanpeng Chen**, a senior algorithm expert and team lead. I develop and deploy perception and decision-making systems for production vehicles. I study how a vehicle can use its limited onboard computing power to interpret its surroundings in real time and decide when to slow down, yield, or proceed.
 
-I have led algorithm development across the full lifecycle, from research exploration and system architecture to model training, inference optimization, engineering validation, and mass-production deployment. I care about systems where model design, data strategy, training pipeline, inference engine, and hardware constraints are considered together, because that is where research becomes usable in real vehicles and edge devices.
+I led the development and open-source release of [FastBEV++](https://github.com/ymlab/advanced-fastbev) (IROS 2026), a bird’s-eye view (BEV) perception model that runs in real time on low-power automotive chips. I also led the team that built [SADrive](https://arxiv.org/abs/2611.35809), a dataset of real driving clips. We use it to test whether models adapt their actions as road conditions change and respond consistently to similar conditions across different environments.
 
-My recent work follows a consistent direction: making advanced AI models both capable and deployable. FastBEV++ explores production-oriented BEV perception; EdgeFM focuses on efficient edge inference for vision-language models; EasyVFX studies resource-efficient visual generation; and our DriveLM work applies VLMs to driving-scene understanding and decision reasoning.
+My collaborators and I also study how to make video generation more efficient and controllable. In [EasyVFX](https://github.com/mayuelala/EasyVFX) (SIGGRAPH 2026), we explored how to reduce the cost of generating visual effects. In [GuideStar](https://arxiv.org/html/2612.46257) (AAAI 2027), we showed how depth maps, sketches, and other spatial cues can guide a single autoregressive video model.
 
 ### Research Vision
 
-I view autonomous driving as one of the most demanding testbeds for embodied intelligence. The next generation of intelligent systems should unify perception, language, prediction, generation, and action, while remaining efficient enough to run on real edge and vehicle platforms. My goal is to build AI systems that understand dynamic scenes, reason about future interactions, and make safe decisions with both predictive and causal awareness.
+A driving video shows just one way an encounter unfolded. If a car had slowed down a second earlier at a crosswalk, would a waiting pedestrian have stepped off the curb sooner? How would that have affected the car’s next move?
+
+I want to combine real driving data with controllable video generation to build world models that capture these two-way interactions. In closed-loop simulation, I’d use them to test whether vision-language-action (VLA) models can anticipate the consequences of their actions and adapt as other road users respond. My goal is for these systems to make safe decisions in real time on production vehicle hardware.
 
 ### Key Highlights
 
